@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="bg-success bg-opacity-10">
+    <div>
+        <div class="text text-center">
+            <h1 class="display-1 fw-bold py-4" style="  font-family: 'Permanent Marker', cursive;
+  font-weight: 400;
+  font-style: normal;">Welcome!!</h1>
+            <h5 class="fs-1 fw-lighter">Explore World Through Hobbies</h5>
+        </div>
+        <div class="d-flex py-5 px-2 container">
+            <img class="w-25" src="{% static 'svgs\astronomy.svg' %}" alt="">
+            <img class="w-25" src="{% static 'svgs\guitar.svg' %}" alt="">
+            <img class="w-25" src="{% static 'svgs\pastime.svg' %}" alt="">
+            <img class="w-25" src="{% static 'svgs\poker-cards.svg' %}" alt="">
+
+        </div>
+
+        <div class="bg-success bg-opacity-25 text-center">
+            <h1 class="fw-bold display-4 pt-5" style="  font-family: 'Permanent Marker', cursive;
+  font-weight: 400;
+  font-style: normal;">My Apps</h1>
+            <a href="{% url 'about' %}"><button type="button"
+                    class="btn btn-light btn-lg py-3 fs-3 fw-bold my-5 px-2"><img src="{% static 'svgs\ball.svg' %}"
+                        width="40px" alt=""><span>Hobbies App</span></button></a>
+        </div>
+    </div>
+</div>
+{% endblock %}
